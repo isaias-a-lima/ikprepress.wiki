@@ -40,5 +40,5 @@ The prepress sector is responsible for ensuring print quality and optimizing fin
 * Create a new branch, based on the "develop" branch, for each task you start.
 * Do unit tests (TDD) and try to cover as many test scenarios as possible.
 * At the end of the task, commit following good practices and create a pull request for the develop branch.
-* For more information, visit the developemnt guide page in our wiki.
+* For more information, visit the development guide page in our wiki.
 
