@@ -4,7 +4,7 @@ Welcome to the ikprepress wiki!
 
 The iKPrepress System API is a management tool designed to assist the prepress sector of the graphic arts industry.
 
-The prepress sector is responsible for ensuring print quality and optimizing finishing processes.
+The prepress sector is responsible for ensuring print quality and optimising the finishing processes.
 
 ## Work tools
 
