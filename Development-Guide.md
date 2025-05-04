@@ -1,4 +1,3 @@
-# Guides and Concepts
 This page provides a development guide and describes the main concepts used in the project.
 
 ## Clean Architecture
